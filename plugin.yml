@@ -1,0 +1,23 @@
+name: ZVanish
+version: 1.0.0
+main: com.kazet.vanish.VanishPlugin
+api-version: '1.21'
+author: kazet
+description: Vanish dengan fake leave/join message dan hilang dari tab list
+
+commands:
+  vanish:
+    description: Toggle vanish
+    aliases: [v]
+    usage: /vanish [player|list]
+
+permissions:
+  vanish.use:
+    description: Boleh pakai /vanish
+    default: op
+  vanish.other:
+    description: Boleh vanish-in player lain
+    default: op
+  vanish.see:
+    description: Bisa lihat player yang lagi vanish (di dunia dan tab list)
+    default: op

@@ -1,0 +1,37 @@
+# ZVanish by kazet
+
+# Pesan palsu yang dikirim ke SEMUA orang pas vanish / unvanish
+send-fake-leave: true
+send-fake-join: true
+fake-leave-message: "&e%player% left the game"
+fake-join-message: "&e%player% joined the game"
+
+# Status vanish tetap nyala walau player relog / server restart
+persist-on-relog: true
+
+# Player yang lagi vanish gak bisa chat (biar ga ketahuan)
+block-chat-while-vanished: true
+
+# Sembunyiin death message & advancement dari player yang lagi vanish
+hide-death-messages: true
+hide-advancements: true
+
+# Cegah vanished player ngambil item (item gak ilang pas ke-pickup diam-diam)
+block-item-pickup: true
+
+# Tampilkan action bar "VANISH ON" ke player yang lagi vanish
+actionbar: true
+
+messages:
+  prefix: "&8[&bVanish&8] "
+  vanish-on: "&aKamu sekarang &lVANISH&a. Orang lain ngira kamu udah keluar."
+  vanish-off: "&cVanish dimatikan. Kamu kelihatan lagi."
+  vanish-on-other: "&a%player% sekarang vanish."
+  vanish-off-other: "&c%player% sudah tidak vanish."
+  still-vanished: "&eKamu masih dalam mode vanish."
+  chat-blocked: "&cKamu lagi vanish, chat diblok. Matikan vanish dulu."
+  actionbar: "&aVANISH ON"
+  list: "&7Lagi vanish: &f%players%"
+  no-permission: "&cKamu gak punya izin."
+  player-not-found: "&cPlayer tidak ditemukan."
+  console-usage: "&cPakai: /vanish <player>"
